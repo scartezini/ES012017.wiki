@@ -1,23 +1,28 @@
-Mesa ---> id
-     ---> nome
-     ---> token
+# Entidades
 
-Cardápio ---> id
-         ---> sessões
+## Mesa 
+* id
+* nome
+* token
 
-Sessões ---> id
-        ---> produtos
-        ---> nome
+## Cardapio 
+* id
+* sessões
 
-Produto ---> id
-        ---> nome 
-        ---> descrição
-        ---> preço
+## Sessoes
+* id
+* produtos
+* nome
 
-Notificação ---> id
-            ---> mesa
-            ---> tipo
-            ---> mensagem
-            ---> atendido
+## Produto 
+* id
+* nome 
+* descricao
+* preco
 
-
+## Notificacao 
+* id
+* mesa
+* tipo
+* mensagem
+* atendido
