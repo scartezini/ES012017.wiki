@@ -18,11 +18,14 @@
 * id: String
 * name: String 
 * description: String
-* price: Float
+* price: Number
 
 ## Notification 
 * id: String
 * table: Table
 * type: String
 * message: String
-* checked: Bool
+* checked: Boolean
+
+# UML
+![ML DIAGRAM](http://i.imgur.com/YHpYJa4.png)
