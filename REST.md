@@ -36,7 +36,7 @@ Além disso, os colchetes são usados para simbolizar uma lista.
 
 ### POST
 * **Novo objeto**: /api/notification
-    - => {table, type, message}
+    - => {table, type}
     - <= {id}
 
 ### GET
