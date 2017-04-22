@@ -1,4 +1,4 @@
-# Objects
+# Objetos
 
 ## Table
 * id: String
