@@ -5,7 +5,7 @@ As descrições das requisições a seguir seguem a seguinte estrutura:
 * **\<Ao que a requisição se refere\>**: \<Rota\>
     - => {\<O que precisa ser enviado na requisição\>}
     - Resposta
-        - <código>: <explicação> (<= {\<O que vai ser recebido de resposta à requisição\>})
+        - <código>: <explicação> (<= \<O que vai ser recebido de resposta à requisição\>)
 
 # Requisições
 
@@ -15,16 +15,16 @@ As descrições das requisições a seguir seguem a seguinte estrutura:
 * **Nova mesa**: /api/table
     - =\> {name}
     - Resposta
-        - 200: Caso o nome seja passado (<= {id, token})
+        - 200: Caso o nome seja passado (<= Todo o objeto)
         - 400: Caso contrário
         
 ### GET:
 * **Por id**: /api/table/<id>
     - Resposta
-        - 200: Para todos os casos (<= {id, name, token})
+        - 200: Para todos os casos (<= Todo o objeto)
 * **Tudo** (Rota: /table)
     - Resposta
-        - 200: Para todos os casos (<= [{id, name, token}])
+        - 200: Para todos os casos (<= [Todos os objetos])
 
 ### DELETE
 * **Por id**: /api/table/<id>
@@ -35,7 +35,7 @@ As descrições das requisições a seguir seguem a seguinte estrutura:
 ### GET
 * **Tudo**: /api/menu
     - Resposta
-        - 200: Para todos os casos (<= [{id, [section]}])
+        - 200: Para todos os casos (<= [Todos os objetos])
 
 ## Notification
 
@@ -43,10 +43,10 @@ As descrições das requisições a seguir seguem a seguinte estrutura:
 * **Novo objeto**: /api/notification
     - => {table, type}
     - Resposta
-        - 200: Caso mesa e tipo sejam passados (<= {id})
+        - 200: Caso mesa e tipo sejam passados (<= Todo o objeto)
         - 400: Caso contrário
 
 ### GET
 * **Tudo**: /api/notification
     - Resposta
-        - 200: Para todos os casos (<= [{id, table, type, message}])
+        - 200: Para todos os casos (<= [Todos os objetos])
