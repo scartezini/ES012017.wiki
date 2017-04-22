@@ -1,24 +1,27 @@
-# REST
+# Table
 
-## Table
 ### POST
 * => {name}
 * <= {id, token}
+
 ### GET
 * _By name_
 * _All_
 * <= {id, name, token}
+
 ### DELETE
 * _By id_
 
-## Menu
+# Menu
+
 ### GET
 * _All_
 
-## Notification
-## POST
+# Notification
+
+### POST
 * => {table, type, message}
 * <= {id}
-## GET
+
+### GET
 * _All_
- 
