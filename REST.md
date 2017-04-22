@@ -18,7 +18,7 @@ Além disso, os colchetes são usados para simbolizar uma lista.
     - \<= {id, token}
 
 ### GET:
-* **Por nome**: /api/table/<name>
+* **Por id**: /api/table/<id>
     - <= {id, name, token}
 * **Tudo** (Rota: /table)
     - <= [{id, name, token}]
