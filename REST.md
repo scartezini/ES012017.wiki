@@ -1,27 +1,44 @@
-# Table
+# Introdução
 
-### POST
-* => {name}
-* <= {id, token}
+As descrições das requisições a seguir seguem a seguinte estrutura:
 
-### GET
-* _By name_
-* _All_
-* <= {id, name, token}
+* **\<Ao que a requisição se refere\>**: \<Rota\>
+    - => {\<O que vai ser enviado na requisição\>}
+    - <= {\<O que vai ser recebido de resposta à requisição\>}
+
+Além disso, os colchetes são usados para simbolizar uma lista.
+
+# Requisições
+
+## Table
+
+### POST:
+* **Nova mesa**: /api/table
+    - =\> {name}
+    - \<= {id, token}
+
+### GET:
+* **Por nome**: /api/table/<name>
+    - <= {id, name, token}
+* **Tudo** (Rota: /table)
+    - <= [{id, name, token}]
 
 ### DELETE
-* _By id_
+* **Por id**: /api/table/<id>
 
-# Menu
+## Menu
 
 ### GET
-* _All_
+* **Tudo**: /api/menu
+    - <= [{id, [section]}]
 
-# Notification
+## Notification
 
 ### POST
-* => {table, type, message}
-* <= {id}
+* **Novo objeto**: /api/notification
+    - => {table, type, message}
+    - <= {id}
 
 ### GET
-* _All_
+* **Tudo**: /api/notification
+    - <= [{id, table, type, message}]
