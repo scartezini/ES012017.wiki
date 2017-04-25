@@ -50,3 +50,8 @@ As descrições das requisições a seguir seguem a seguinte estrutura:
 * **Tudo**: /api/notification
     - Resposta
         - 200: Para todos os casos (<= [Todos os objetos])
+
+### DELETE
+* **Por id**: /api/notification/<id>
+    - Resposta
+        - 200: Para todos os casos
