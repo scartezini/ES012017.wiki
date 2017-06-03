@@ -36,6 +36,15 @@ As descrições das requisições a seguir seguem a seguinte estrutura:
 * **Tudo**: /api/menu
     - Resposta
         - 200: Para todos os casos (<= [Todos os objetos])
+### PUT
+* **Por id**: /api/menu/<id>
+    - Resposta
+        - 200: Para todos os casos
+
+### DELETE
+* **Por id**: /api/menu/<id>
+    - Resposta
+        - 200: Para todos os casos
 
 ## Notification
 
