@@ -8,17 +8,25 @@ As descrições das requisições a seguir seguem a seguinte estrutura:
         - <código>: <explicação> (<= \<O que vai ser recebido de resposta à requisição\>)
 
 # Requisições
+## Restaurant
+
+### POST
+* **Novo restaurante**: /api/restaurant
+    - =\> {name, email, address, number, cnpj, website, password}
+    - Resposta
+        - 200: Caso todos os componentes sejam passados (<= cookie)
+        - 400: Caso contrário
 
 ## Table
 
-### POST:
+### POST
 * **Nova mesa**: /api/table
     - =\> {name}
     - Resposta
         - 200: Caso o nome seja passado (<= Todo o objeto)
         - 400: Caso contrário
         
-### GET:
+### GET
 * **Por id**: /api/table/<id>
     - Resposta
         - 200: Para todos os casos (<= Todo o objeto)
