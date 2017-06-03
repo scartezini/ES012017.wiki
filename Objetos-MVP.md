@@ -40,4 +40,4 @@
 * checked: Boolean
 
 # UML
-![UML](http://i.imgur.com/zyiJ3Tt.png)
+![UML](http://i.imgur.com/EkOXPH2.png)
