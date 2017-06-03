@@ -1,5 +1,14 @@
 # Descrição
 
+## Restaurant
+* name: String
+* email: String 
+* address: String
+* number: String
+* cnpj: String
+* website: String
+* password: String
+
 ## Table
 * id: String
 * name: String
