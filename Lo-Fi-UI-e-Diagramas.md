@@ -1,5 +1,3 @@
-# Diagramas
-
 Essa seção apresenta diagramas que esboçam a interface das aplicações a serem feitas nesse projeto.
 
 ## Aplicação do cliente (MPV)
