@@ -6,4 +6,4 @@ Essa seção apresenta diagramas que esboçam a interface das aplicações a ser
 ![Lo-Fi do Cliente](http://imgur.com/qFEevIn.png)
 
 ## Aplicação do garçom (MPV)
-![Lo-Fi do Garçom](http://imgur.com/gYwWMJp.png)
+![Lo-Fi do Garçom](http://i.imgur.com/n2qVOs0.png)
