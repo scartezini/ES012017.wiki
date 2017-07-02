@@ -8,6 +8,14 @@ As descrições das requisições a seguir seguem a seguinte estrutura:
         - <código>: <explicação> (<= \<O que vai ser recebido de resposta à requisição\>)
 
 # Requisições
+## Access
+
+### POST
+* **Login**: /api/access
+    - =\> {token}
+    - Resposta
+    - 200: Caso o token exista (<= cookie)
+    - 301: Caso contrário
 ## Restaurant
 
 ### POST
