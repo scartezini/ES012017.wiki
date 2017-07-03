@@ -1,5 +1,3 @@
-## Aplicação cliente
-
 ### TESTE 001
  
 * Entre na página inicial do sistema
@@ -54,4 +52,3 @@
 * Como garçom, cadastre um novo produto na sessão vazia criada anteriormente
 * Recarregue a página do menu
 * Deve aparecer a nova sessão com o menu cadastrado
- 
